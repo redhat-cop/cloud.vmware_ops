@@ -1,2 +1,2 @@
 # Default code owners for all files and directories
-*       @mikemorency
+*       @ansible-collections/eco-ansible-content @mikemorency
